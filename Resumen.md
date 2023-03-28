@@ -1,1 +1,0 @@
-Resumen Capítulo 1
