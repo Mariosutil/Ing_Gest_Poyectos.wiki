@@ -1,4 +1,40 @@
 # Resumen de contenidos
+Existen dos modelos de gestión que son la gestión ágil y la gestión de proyectos predictiva. 
+Valores del manifiesto ágil:
+
+- Valorar a los individuos y su interacción más que a los procesos y las herramientas.
+
+- Valorar el software que funciona por encima de documentación.
+
+- Valorar la colaboración con el cliente más que la negociación contractual.
+
+- Valorar más la respuesta al cambio que el seguimiento del plan.
+
+Los 12 principios del manifiesto ágil son:
+Satisfacer al cliente, que existan requisitos cambiantes, entregar con frecuencia un software que funcione, los desarrolladores deben de trabajar junto con las personas del negocio, aportar confianza a los individuos para que realicen la tarea adecuadamente, que existan reuniones para comunicar la información, un software que funciona es la principal medida del progreso, que exista un ritmo constante de forma indefinida, atención continua, simplicidad, una buena organización y reflexionar para ser más eficientes.
+
+Principales características de Scrum:
+-	Equipos que comparten sus conocimientos.
+-	Desarrollo incremental.
+-	Calidad depende del conocimiento de las personas y de su creatividad.
+-	Solapamiento de fases.
+
+Conceptos de Scrum: 
+
+- El desarrollo puede ser completo, o incremental.
+
+- El trabajo puede ser secuencial o concurrente.
+
+- El conocimiento se puede basar en los procesos o en las personas.
+
+2 modelos de Scrum:
+
+- La gestión predictiva, en el inicio se obtiene el resultado final del producto cumpliendo el plazo y los recursos que se acuerden.
+
+- La gestión evolutiva, se encarga de entregar algo lo antes posible al cliente, emplea el solapamiento de las fases y se puede llevar a cabo en ingeniería concurrente o en agilidad. 
+
+La ingeniería concurrente se centra en la calidad de los procesos. 
+La agilidad se centra en el conocimiento táctico de las personas.
 
 # Glosario de términos
 
