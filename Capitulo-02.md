@@ -15,8 +15,7 @@ A cada integrante se le asigna un rol y este se va encargar de autogestionarse s
 
 • Pila del producto: muestra los requisitos y da les da prioridad en función del punto de vista del cliente.  
 • Pila del sprint: es la lista de todas las tareas necesarias para cumplir los requisitos del cliente de cada sprint, se realiza por los desarrolladores.  
-• Incremento: es la parte del producto que se produce en cada sprint y que se entrega al cliente. El primer sprint ("sprint cero"), inicia el proyecto.  
-El objetivo es conseguir la calidad esperada del producto.
+• Incremento: es la parte del producto que se produce en cada sprint y que se entrega al cliente. El primer sprint ("sprint cero"), inicia el proyecto. El objetivo es conseguir la calidad esperada del producto.
 
 **Eventos**
 
