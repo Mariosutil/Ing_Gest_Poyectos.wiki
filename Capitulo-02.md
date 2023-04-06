@@ -47,7 +47,7 @@ operarios de una cadena forman un grupo de trabajo; aunque tienen un jefe
 común, y trabajan en la misma organización, cada uno responde de forma
 individual.
 
-**Equipo:**Un equipo tiene espíritu de colaboración y un propósito común: conseguir
+**Equipo:** un equipo tiene espíritu de colaboración y un propósito común: conseguir
 el mayor valor posible para la visión del cliente. Los desarrolladores se
 autogestionan para trabajar y responder de forma conjunta. No hay un gestor
 para delimitar, asignar y coordinar las tareas. Son los desarrolladores los que
