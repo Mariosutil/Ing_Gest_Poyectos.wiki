@@ -1,6 +1,6 @@
 # Resumen de contenidos
 
-Los modelos de gestión llevan a desarrollar unos principios de trabajo y valores de organización que deben ser flexibles para adaptarse a las diversas empresas y proyectos, sin olvidar que una buena gestión busca utilizar las más modernas herramientas, pero adecuándolas al equipo de cada empresa. 
+> Los modelos de gestión llevan a desarrollar unos principios de trabajo y valores de organización que deben ser flexibles para adaptarse a las diversas empresas y proyectos, sin olvidar que una buena gestión busca utilizar las más modernas herramientas, pero adecuándolas al equipo de cada empresa. 
 
 Los **principios** que forman el soporte de las prácticas son:
 - Entrega de valor
