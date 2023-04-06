@@ -26,7 +26,7 @@ El objetivo es conseguir la calidad esperada del producto.
 • Retrospectiva del sprint: es una reunión que se realiza al finalizar el sprint creando y aplicando un plan de mejoras.      
 • Revisión del sprint: es una reunión informal final para enseñar el incremento y recoger sugerencias, exponiéndose el objetivo del sprint y demostrando el funcionamiento de cada parte.  
 
-Además, scrum nos permite trabajar en varias tareas a la vez y avanzar de forma simultánea
+Además, scrum nos permite trabajar en varias tareas a la vez y avanzar de forma simultánea.
 
 # Glosario de términos
 
