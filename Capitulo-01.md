@@ -36,6 +36,10 @@ Conceptos de Scrum:
 La ingeniería concurrente se centra en la calidad de los procesos. 
 La agilidad se centra en el conocimiento táctico de las personas.
 
+Para poder utilizar scrum de forma adecuada, es recomendable que las personas que lo vayan a utilizar primero se lean el manual porque si el objetivo esta puesto en el proceso, sin conocimiento teóricos se perderá agilidad.
+
+
+
 # Glosario de términos
 
 # Diagrama conceptual
