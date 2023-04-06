@@ -33,7 +33,7 @@ Otras prácticas utilizadas son: _Estimación sin puntos de historia_, _Kanban_,
 
 - **Cultura de empresa**: consiste en la suma de las características organizacionales y de gobernanza de la empresa, que aceleran o frenan su ágil desarrollo.
 
-- **Propietario del producto o producto owner**: responsable de la pila del producto, gestionando y priorizando los requisitos y haciendo los cambios necesarios para una pronta y continua entrega del valor. Representa al cliente y comunica la visión de éste al equipo. 
+- **Propietario del producto o product owner**: responsable de la pila del producto, gestionando y priorizando los requisitos y haciendo los cambios necesarios para una pronta y continua entrega del valor. Representa al cliente y comunica la visión de éste al equipo. 
 
 - **Desarrolladores**: responsables de mejorar los resultados y métodos, comprometiéndose con su trabajo y favoreciendo con su talento e inteligencia colectiva al cliente. 
 
