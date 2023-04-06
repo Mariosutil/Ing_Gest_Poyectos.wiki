@@ -58,6 +58,8 @@ Para poder utilizar scrum de forma adecuada, es recomendable que las personas qu
 -	**Timeboxing:** estrategia de gestión del tiempo orientada a los objetivos que pueden ayudarte a aumentar la productividad.
 
 # Diagrama conceptual
+![image](https://user-images.githubusercontent.com/127233991/230457165-ca0b7e66-cf59-4c90-b788-45fc1dbd9ef7.png)
+
 
 # Preguntas de comprensión
 
