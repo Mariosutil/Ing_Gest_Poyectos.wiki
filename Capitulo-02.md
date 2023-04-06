@@ -34,7 +34,7 @@ Este es el glosario de términos de mi parte del capítulo:
 
 **Sprint:** es el núcleo fundamental de scrum, en torno al que se organizan todos los demás. A veces se llama también «iteración». Es el nombre que recibe cada etapa de trabajo con un objetivo concreto dentro del proyecto. La división del trabajo en sprints, que tienen una duración fija y constante que permite mantener el ritmo de avance.
 
-**Scrum diario:** es una reunión diaria breve, de no más de 15 minutos, en la que los desarrolladores sincronizan el trabajo y establecen el plan para las 24 horas siguientes
+**Scrum diario:** es una reunión diaria breve, de no más de 15 minutos, en la que los desarrolladores sincronizan el trabajo y establecen el plan para las 24 horas siguientes.
 
 **Incremento:**es la parte de producto producida en un sprint y que se encuentra en condiciones de ser entregada al cliente; es decir: terminada, probada y operativa. No se deben considerar incrementos a prototipos, módulos o ni a partes pendientes de pruebas.
 
