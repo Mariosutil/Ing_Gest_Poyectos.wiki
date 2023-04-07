@@ -100,3 +100,15 @@ No son todos iguales porque no existe un diagrama estándar de árbol, sino que 
 
 
 # Enlaces de interés
+
+- **Enlace sobre plantillas de diagramas para retrospectivas:**
+
+https://miro.com/es/plantillas/herramienta-retrospectiva/ 
+
+- **Enlace para utilizar diagrama de árbol de producto:**
+
+https://miro.com/es/plantillas/podar-arbol-de-producto/ 
+
+- **Enlace acerca de roles y sus responsabilidades en un proyecto scrum:**
+
+https://www.gestiondeproyectos-master.com/roles-y-responsabilidades-en-un-proyecto-scrum/ 
