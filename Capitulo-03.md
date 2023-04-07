@@ -50,7 +50,7 @@ Otras prácticas utilizadas son: _Estimación sin puntos de historia_, _Kanban_,
 
 # Diagrama conceptual
 
-**Dos diagramas interesantes sobre prácticas para flexibilizar scrum son:**
+**Dos diagramas interesantes sobre prácticas para flexibilizar scrum, que ayudan a personalizar el modelo de gestión de un proyecto o equipo son:**
 
 - **ESTIMACIÓN DE PÓQUER:** 
 
