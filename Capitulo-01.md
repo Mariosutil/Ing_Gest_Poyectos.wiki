@@ -62,5 +62,13 @@ Para poder utilizar scrum de forma adecuada, es recomendable que las personas qu
 
 
 # Preguntas de comprensión
+-	**¿En qué se basa la gestión predictiva?**
+En el inicio se obtiene el resultado final del producto cumpliendo el plazo y los recursos que se acuerden.
+-	**¿En qué tipo de modelo de gestión está inspirado Scrum?**
+Gestión ágil.
+-	**¿Qué características importantes tiene Scrum?**
+Equipos que comparten sus conocimientos, desarrollo incremental, calidad depende del conocimiento de las personas y de su creatividad, solapamiento de fases.
+-  **¿Se podría comenzar a realizar el proyecto sin haberse leído inicialmente el manual?** 
+Se recomienda que los participantes antes de realizar el proyecto que se lean el manual para realizar el trabajo de forma ágil
 
 # Enlaces de interés
