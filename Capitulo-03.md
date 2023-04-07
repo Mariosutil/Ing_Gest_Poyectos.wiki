@@ -73,7 +73,7 @@ Refleja la evolución previsible en función de la velocidad del equipo con tres
 
 # Preguntas de comprensión
 
-**1. ¿Por qué se recomienda el rol de Scrum master en una empresa grande con rotación del personal?**
+**1. ¿Por qué se recomienda el rol de Scrum Master en una empresa grande con rotación del personal?**
 
 Porque garantiza que el marco scrum funcione gracias a que modera las reuniones diarias donde se resuelven los distintos impedimentos y consigue que el equipo avance.
 
@@ -83,7 +83,7 @@ Porque garantiza que el marco scrum funcione gracias a que modera las reuniones 
 No, sería un error puesto que sin una base que se asiente en unos principios y valores scrum solo se conseguiría una lenta organización y unos mediocres resultados por parte del equipo.
 
 
-**3. ¿Es importante actualizar el gráfico burn down diariamente?**
+**3. ¿Es importante actualizar el Gráfico Burn Down diariamente?**
 
 Sí, es importante porque en este gráfico se refleja el esfuerzo pendiente de todas las tareas sin terminar. En el eje Y se representan los puntos de trabajo que no se han realizado y en el eje X los días del sprint; así en la diagonal queda reflejado el avance de un sprint.
 
