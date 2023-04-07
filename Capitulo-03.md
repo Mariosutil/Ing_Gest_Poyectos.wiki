@@ -73,10 +73,12 @@ Refleja la evolución previsible en función de la velocidad del equipo con tres
 
 # Preguntas de comprensión
 
-1.	¿Por qué se recomienda el rol de Scrum master en una empresa grande con rotación del personal?
+**1. ¿Por qué se recomienda el rol de Scrum master en una empresa grande con rotación del personal?**
+
 Porque garantiza que el marco scrum funcione gracias a que modera las reuniones diarias donde se resuelven los distintos impedimentos y consigue que el equipo avance.
 
-2.	¿En el marco scrum podríamos centrarnos únicamente en las herramientas?
+**2. ¿En el marco scrum podríamos centrarnos únicamente en las herramientas?**
+
 No, sería un error puesto que sin una base que se asiente en unos principios y valores scrum solo se conseguiría una lenta organización y unos mediocres resultados por parte del equipo.
 
 3.	¿Es importante actualizar el gráfico burn down diariamente?
