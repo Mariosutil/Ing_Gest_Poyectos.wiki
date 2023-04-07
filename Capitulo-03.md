@@ -10,6 +10,7 @@ Los **principios** que forman el soporte de las prácticas son:
 - Atención continua a la excelencia
 - Operativa visible
 - Cadencia y sincronización global
+- Personas sobre procesos
 
 Las características de organización y gobernanza forman la **cultura de empresa**, que frena o acelera su ágil desarrollo. La dirección debe seguir los mismos valores, apoyando a su personal comprometido y con talento.
 
