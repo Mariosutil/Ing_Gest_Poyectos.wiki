@@ -66,6 +66,11 @@ Muestra una baraja con números para estimar el esfuerzo y la duración de las t
 
 Refleja la evolución previsible en función de la velocidad del equipo con tres estimaciones: pesimista, prevista (realista) y optimista.
 
+**Y un diagrama relacional entre los roles en un proyecto scrum es:**
+
+![image](https://user-images.githubusercontent.com/127235455/230578077-4f834245-8c44-4a25-8ee3-0be1679ec7b5.png)
+
+
 # Preguntas de comprensión
 
 # Enlaces de interés
