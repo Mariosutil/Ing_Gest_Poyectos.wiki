@@ -64,6 +64,9 @@ comerciales, marketing, operadores del sistema que se desarrolla, soporte a
 usuarios.
 
 # Diagrama conceptual
+![image](https://user-images.githubusercontent.com/127235680/230680061-d63ada23-d060-4009-893b-3bbc239e4c63.png)
+
+![image](https://user-images.githubusercontent.com/127235680/230680084-c7a347e9-69ba-4ff9-a5f5-93da6fc39adc.png)
 
 # Preguntas de comprensión
 
