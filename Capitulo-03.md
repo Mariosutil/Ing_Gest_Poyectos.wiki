@@ -52,9 +52,12 @@ Otras prácticas utilizadas son: _Estimación sin puntos de historia_, _Kanban_,
 **Dos diagramas interesantes sobre prácticas para flexibilizar scrum son:**
 
 **ESTIMACIÓN DE PÓQUER:**
+
+
 ![image](https://user-images.githubusercontent.com/127235455/230569864-7090f79f-3601-4f72-bff7-76b238f903b2.png)
 
 Muestra una baraja con números para estimar el esfuerzo y la duración de las tareas.
+
 
 
 **GRÁFICO DE PRODUCTO:**
