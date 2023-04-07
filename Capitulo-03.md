@@ -93,7 +93,7 @@ Sí, es importante porque en este gráfico se refleja el esfuerzo pendiente de t
 El WIP (Work In Process) indica el número máximo de tareas que pueden estar a la vez en la misma fase del proceso y en las que el equipo puede trabajar simultáneamente. 
 
 
-**5. ¿Los diagramas de árbol son todos iguales?**
+**5. ¿Los Diagramas de Árbol son todos iguales?**
 
 No son todos iguales porque no existe un diagrama estándar de árbol, sino que hay múltiples, como el desarrollado por Khurram Bhatti.
 
