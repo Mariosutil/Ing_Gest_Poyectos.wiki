@@ -69,5 +69,24 @@ usuarios.
 ![image](https://user-images.githubusercontent.com/127235680/230680084-c7a347e9-69ba-4ff9-a5f5-93da6fc39adc.png)
 
 # Preguntas de comprensión
+**1. ¿Qué es lo que se pretende conseguir con la realización de las distintas reuniones?**
+Dependiendo de la reunión que se esté realizando, el objetivo es distinto, pero al fin y al cabo están enfocados a conseguir lo mismo, llevar a cabo con la mejor organización posible la elaboración de un proyecto o un producto que tiene que ser entregado a un usuario en un plazo determinado de tiempo.
+
+**2. ¿Qué es lo que se analiza en la retrospectiva des sprint?**
+Se analiza la manera de trabajar, por otro lado, la perspectiva del propietario de producto puede aportar mucho valor, ya que es responsable de mantener el foco en construir lo que el cliente necesita
+
+**3. ¿Quién es el propietario del producto?**
+Es el que toma las decisiones del cliente. Si el cliente es una propia empresa , este rol lo suele asumir el responsable de marketing, en desarrollos externos, suele ser el responsable del proceso de adquisición al cliente. Incluso el propietario puede delegar en el equipo o alguien de confianza.
+
+**4. ¿Qué es una pila de producto?**
+Todo el trabajo necesario para obtener el producto final cumpliendo los requisitos dados por el cliente. En resumen, representa todo aquello que esperan el cliente , los usuarios y todas las demás partes interesadas.
+
+**5. Nombra los distintos eventos posibles**
+
+• Sprint
+• Reunión de planificación del sprint
+• Scrum diario
+• Revisión del sprint
+• Retrospectiva del sprint
 
 # Enlaces de interés
