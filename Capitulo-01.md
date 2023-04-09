@@ -72,4 +72,5 @@ Equipos que comparten sus conocimientos, desarrollo incremental, calidad depende
 Se recomienda que los participantes antes de realizar el proyecto que se lean el manual para realizar el trabajo de forma ágil
 
 # Enlaces de interés
+- Página sobre la historia de Scrum:
 [https://proyectosagiles.org/historia-de-scrum/#:~:text=El%20concepto%20de%20Scrum%20tiene,ordenadores%20de%20HP%20y%20otros](https://proyectosagiles.org/historia-de-scrum/#:~:text=El%20concepto%20de%20Scrum%20tiene,ordenadores%20de%20HP%20y%20otros)
