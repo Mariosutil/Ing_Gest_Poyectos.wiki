@@ -70,6 +70,7 @@ usuarios.
 
 # Preguntas de comprensión
 **1. ¿Qué es lo que se pretende conseguir con la realización de las distintas reuniones?**
+
 Dependiendo de la reunión que se esté realizando, el objetivo es distinto, pero al fin y al cabo están enfocados a conseguir lo mismo, llevar a cabo con la mejor organización posible la elaboración de un proyecto o un producto que tiene que ser entregado a un usuario en un plazo determinado de tiempo.
 
 **2. ¿Qué es lo que se analiza en la retrospectiva des sprint?**
