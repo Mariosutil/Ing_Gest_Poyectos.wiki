@@ -104,3 +104,5 @@ Todo el trabajo necesario para obtener el producto final cumpliendo los requisit
 
 
 # Enlaces de interés
+**Enlace relacionado con la planificación de los sprints**
+https://www.atlassian.com/es/agile/scrum/sprint-planning
