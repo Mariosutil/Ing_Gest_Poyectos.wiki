@@ -104,5 +104,10 @@ Todo el trabajo necesario para obtener el producto final cumpliendo los requisit
 
 
 # Enlaces de interés
-**Enlace relacionado con la planificación de los sprints**
+**Enlace relacionado con la planificación de los sprints:**
+
 https://www.atlassian.com/es/agile/scrum/sprint-planning
+**Otro enlace con relación a los roles:**
+
+https://www2.deloitte.com/es/es/pages/technology/articles/roles-y-responsabilidades-scrum.html
+
